@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "dklXRRLmlbo=",
+  "success": true,
+  "projectFilePath": "/home/aleksandr/development/repo3/Main/Main.csproj",
+  "expectedPackageFiles": [
+    "/home/aleksandr/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
