@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="class_Definition/class_Definition.csproj" />
+  <Project Path="Main/Main.csproj" />
+</Solution>

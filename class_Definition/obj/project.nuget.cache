@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lXDyKt4pERM=",
+  "success": true,
+  "projectFilePath": "/home/aleksandr/development/repo3/class_Definition/class_Definition.csproj",
+  "expectedPackageFiles": [
+    "/home/aleksandr/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
