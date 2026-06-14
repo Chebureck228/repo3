@@ -21,7 +21,7 @@ public class DebitAccount : BankAccount
     public override void Withdraw(decimal amount)
     {
         if (Balance - amount < 0)
-                throw new NotEnoughMoneyException("Недостаточно средств для снятия со счета! ", Balance - amount);
+            throw new NotEnoughMoneyException("Недостаточно средств для снятия со счета! ", Balance - amount);
         else
         {
             Balance -= amount;
@@ -64,7 +64,7 @@ public class AccountNotFoundException : Exception
 public class Client
 {
     public string Name { get; set; }
-    public List<BankAccount> Accounts { get; set; }
+    private List<BankAccount> Accounts { get; set; }
 
     public Client(string name)
     {
@@ -79,8 +79,8 @@ public class Client
             if (account.Number == name)
             {
                 WriteLine("У вас уже есть счет с таким номером! ");
+                return;
             }
-            return;
         }
         Accounts.Add(new DebitAccount(name));
     }
@@ -95,12 +95,33 @@ public class Client
         throw new AccountNotFoundException("Счет с таким номером не существует!", name);
     }
 
-    public void Transfer(decimal amount, string ingoing, string outgoing)
+    public void Transfer(decimal amount, string outgoing, string ingoing)
     {
         BankAccount from = Accounts[FindAccount(outgoing)];
         BankAccount to = Accounts[FindAccount(ingoing)];
         from.Withdraw(amount);
         to.Deposit(amount);
-        WriteLine($"Средства в размере: {amount} были переведены со счета {from} на {to}");
+        WriteLine($"Средства в размере: {amount} были переведены со счета {from.Number} на {to.Number}");
+    }
+
+    public void ShowAmount(string acc_number)
+    {
+        WriteLine($"{this[acc_number].Number}: {this[acc_number].Balance}");
+    }
+
+    public BankAccount this[string number]
+    {
+        get 
+        {
+            return Accounts[FindAccount(number)];
+        }
+    }
+
+    public BankAccount this[int index]
+    {
+        get
+        {
+            return Accounts[index];
+        }
     }
 }

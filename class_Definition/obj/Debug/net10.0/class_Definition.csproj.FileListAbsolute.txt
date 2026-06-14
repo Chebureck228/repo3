@@ -32,3 +32,4 @@
 /home/aleksandr/development/repo3/class_Definition/obj/Debug/net10.0/refint/class_Definition.dll
 /home/aleksandr/development/repo3/class_Definition/obj/Debug/net10.0/class_Definition.pdb
 /home/aleksandr/development/repo3/class_Definition/obj/Debug/net10.0/ref/class_Definition.dll
+/home/aleksandr/development/repo3/class_Definition/obj/Debug/net10.0/class_Definition.sourcelink.json
